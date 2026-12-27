@@ -20,7 +20,7 @@ def vertical_edge_detect(img):
 
     for y in range(h-2):
         for x in range(w-2):
-            region = img_small[y:y+3, x:x+3]
+            region = gray[y:y+3, x:x+3]
             output[y,x] = np.sum(region * filter)
 
     edge_img = np.clip(np.abs(output), 0, 255).astype(np.uint8)
