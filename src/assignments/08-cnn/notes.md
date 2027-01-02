@@ -9,5 +9,5 @@
 #### c. 객체 검출에서 IoU와 non-max suppression은 각각 무엇을 하는가.
 > IoU는 Intersection Over Union의 약자로 bounding box의 합집합 영역 분의 교집합 영역을 나타냅니다. (교집합 / 합집합) 이를 통해, 객체가 정확하게 검출되었는지 판단할 수 있습니다.
 
-> Non-max suppression은 각 grid가 중복하여 한 객체를 탐지하였을 때 최적의 bounding box 예측값만 남기고 제거하는 방법입니다. Confidence 그리고, IoU의 각 임계값을 설정하여 이보다 낮은 것들은 채택하지 않습니다.   
+> Non-max suppression은 각 grid가 중복하여 한 객체를 탐지하였을 때 최적의 bounding box 예측값만 남기고 제거하는 방법입니다. Confidence 그리고, IoU의 각 임계값을 설정하여 채택의 기준을 설정합니다.
 Confidence가 높으면 채택하고, 채택된 bbox에 대해 후보 bbox IoU가 높으면 해당 위치에 중복된 bbox 후보라고 판단하고 제거합니다.
